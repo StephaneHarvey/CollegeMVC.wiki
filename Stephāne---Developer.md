@@ -6,8 +6,8 @@
 
 3.List of Task 
 * Take ownership of resolving one or more issues (requirements or ideas which can be considered as tasks to be done) for the project, in order to make their contribution to the project clear. 
-*  Help their fellow developers improve some of their code by pushing some modifications back into the repository; the developer can assign issues from incomplete tasks to fellow developers. 
-* Code should interface elegantly with the parts of the system owned by other developers. Their classes should follow designs (created by Systems Analyst / Coordinators) and adhere to OO principles (e.g. encapsulation, inheritance and perhaps polymorphism).
+*  Help my fellow developer and improve some of their code by pushing some modifications back into the repository 
+* Code should interface elegantly with the parts of the system owned by other developers. Classes should follow designs (created by Systems Analyst / Coordinators) and adhere to OO principles (e.g. encapsulation, inheritance and perhaps polymorphism).
 * Code should be clean and easy to maintain, robust, handle errors properly and be easy to deploy. Various tests should be carried out on all written methods or functions in the code.
 * Responsible for resolving Issues 
 * Designs that the Analyst provides will work as a guide for myself to generate into code/classes
