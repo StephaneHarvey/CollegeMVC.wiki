@@ -6,5 +6,5 @@
 * Maintaining tidiness in GitHub and making sure everything is in place.
 * Producing documents: Class Diagram, Use Case Diagram, Use Case Description, Entity Relationship Diagram, and Low-fidelity Wireframes.
 4. Weekly progress:
-As a team, we allocated our roles after enhancement week, and the developers did set up the MVC project and added some changes. In the meantime, my fellow analyst and I worked on the initial documentation of the system which took a bit of time and we are aiming to get more documentation done and check our work through any feedback we get from our tutors.
-We ar  
+As a team, we allocated our roles throughout enhancement week and the developers did set up the MVC project and added some changes. In the meantime, my fellow analyst and I worked on the initial documentation of the system which took a bit of time and we are aiming to get more documentation done and check our work through any feedback we get from our tutors.
+
