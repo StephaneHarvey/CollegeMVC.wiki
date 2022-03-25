@@ -7,4 +7,4 @@
 * Creating Documents: Class Diagram, Use Case Diagram,. Use Case Descriptions, Entity Relationship Diagram, Low-fidelity Wireframes. Between myself and my team analyst, we will design a number of documents to pedantically blueprint the design of out system. 
 
 4. Weekly progress:
-The team has held meetings to discuss roles in more depth. The system analysts have started work on the documentation which can be seen in 
+The team has held meetings to discuss roles in more depth. The analysts have started work on the documentation which can be seen in the "System Documentation" page. We are slowly working through drafts and re-drafts to figure out the best modelling for this system.
