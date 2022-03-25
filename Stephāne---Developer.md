@@ -17,6 +17,7 @@ I will be collaborating with my developer counterpart (Sanad) frequently through
 
 Weekly Progress -
 
-Week 23 -
-Week 24 - 
-Week 25 -
+Throughout reading week the team and I discussed the roles in more depth. System analysts started work on diagrams
+In reading week I set up the Full MVC project and merged it onto GitHub
+Week 23 and 24 I have created the models and controllers and added the data given in the brief and implemented it into code for the project
+Week 25 I have created the staff model and I aim to fix the database error.
